@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/*.log
+data/raw/*.csv
+data/processed/*.parquet
